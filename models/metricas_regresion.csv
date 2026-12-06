@@ -1,0 +1,5 @@
+modelo,MAE,RMSE,R2,rmse_cv,rmse_cv_std,acierto_aprob,archivo,seleccionado
+Ridge,0.693,1.047,0.885,0.856,0.048,0.934,Ridge Regression.joblib,true
+Random Forest,0.748,1.109,0.871,0.883,0.041,0.929,Random Forest Regressor.joblib,false
+Gradient Boosting,0.716,1.086,0.876,0.884,0.057,0.929,Gradient Boosting Regressor.joblib,false
+SVR (RBF),0.845,1.213,0.845,1.072,0.148,0.924,SVR Regressor.joblib,false

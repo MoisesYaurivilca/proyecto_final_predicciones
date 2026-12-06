@@ -1,0 +1,308 @@
+{
+  "clasificacion": {
+    "mejor": "Random Forest",
+    "umbral": 0.51,
+    "parametros": {
+      "Regresión Logística": {
+        "C": 0.1
+      },
+      "Random Forest": {
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "Gradient Boosting": {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.05,
+        "max_depth": null
+      },
+      "SVM (RBF)": {
+        "C": 5,
+        "gamma": 0.05
+      }
+    },
+    "metricas": [
+      {
+        "modelo": "Random Forest",
+        "accuracy": 0.943,
+        "bal_accuracy": 0.949,
+        "precision": 0.882,
+        "recall": 0.974,
+        "f1": 0.926,
+        "roc_auc": 0.983,
+        "pr_auc": 0.97,
+        "f1_cv": 0.893,
+        "f1_cv_std": 0.022,
+        "seg": 7.176
+      },
+      {
+        "modelo": "Gradient Boosting",
+        "accuracy": 0.943,
+        "bal_accuracy": 0.944,
+        "precision": 0.901,
+        "recall": 0.948,
+        "f1": 0.924,
+        "roc_auc": 0.977,
+        "pr_auc": 0.956,
+        "f1_cv": 0.885,
+        "f1_cv_std": 0.024,
+        "seg": 3.315
+      },
+      {
+        "modelo": "Regresión Logística",
+        "accuracy": 0.91,
+        "bal_accuracy": 0.915,
+        "precision": 0.837,
+        "recall": 0.935,
+        "f1": 0.883,
+        "roc_auc": 0.98,
+        "pr_auc": 0.964,
+        "f1_cv": 0.881,
+        "f1_cv_std": 0.025,
+        "seg": 7.256
+      },
+      {
+        "modelo": "SVM (RBF)",
+        "accuracy": 0.91,
+        "bal_accuracy": 0.915,
+        "precision": 0.837,
+        "recall": 0.935,
+        "f1": 0.883,
+        "roc_auc": 0.977,
+        "pr_auc": 0.964,
+        "f1_cv": 0.86,
+        "f1_cv_std": 0.014,
+        "seg": 0.875
+      }
+    ],
+    "importancia": [
+      {
+        "variable": "nota_bim2",
+        "importancia": 0.30869919540663254,
+        "std": 0.04656629905957111
+      },
+      {
+        "variable": "nota_bim1",
+        "importancia": 0.09852851612309382,
+        "std": 0.025608649867724525
+      },
+      {
+        "variable": "aspira_estudios_superiores",
+        "importancia": 0.006916647496357683,
+        "std": 0.0035090861869177133
+      },
+      {
+        "variable": "turno",
+        "importancia": 0.006339389896486636,
+        "std": 0.004517731359518242
+      },
+      {
+        "variable": "area",
+        "importancia": 0.0022722108611679115,
+        "std": 0.0027828785989356653
+      },
+      {
+        "variable": "cursos_desaprobados",
+        "importancia": 0.0016601505174790607,
+        "std": 0.008922249493742228
+      },
+      {
+        "variable": "edad",
+        "importancia": 0.0,
+        "std": 0.0
+      },
+      {
+        "variable": "grado",
+        "importancia": 0.0,
+        "std": 0.0
+      },
+      {
+        "variable": "educacion_madre",
+        "importancia": 0.0,
+        "std": 0.0
+      },
+      {
+        "variable": "educacion_padre",
+        "importancia": 0.0,
+        "std": 0.0
+      },
+      {
+        "variable": "tiempo_traslado",
+        "importancia": 0.0,
+        "std": 0.0
+      },
+      {
+        "variable": "horas_estudio",
+        "importancia": 0.0,
+        "std": 0.0
+      }
+    ],
+    "umbral_comparacion": [
+      {
+        "umbral": "0.50 (por defecto)",
+        "precision": 0.882,
+        "recall": 0.974,
+        "f1": 0.926
+      },
+      {
+        "umbral": "0.51 (optimizado)",
+        "precision": 0.882,
+        "recall": 0.974,
+        "f1": 0.926
+      }
+    ]
+  },
+  "regresion": {
+    "mejor": "Ridge",
+    "parametros": {
+      "Ridge": {
+        "alpha": 0.1
+      },
+      "Random Forest": {
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "Gradient Boosting": {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "max_depth": 3
+      },
+      "SVR (RBF)": {
+        "C": 5,
+        "epsilon": 0.5
+      }
+    },
+    "metricas": [
+      {
+        "modelo": "Ridge",
+        "MAE": 0.693,
+        "RMSE": 1.047,
+        "R2": 0.885,
+        "rmse_cv": 0.856,
+        "rmse_cv_std": 0.048,
+        "acierto_aprob": 0.934
+      },
+      {
+        "modelo": "Random Forest",
+        "MAE": 0.748,
+        "RMSE": 1.109,
+        "R2": 0.871,
+        "rmse_cv": 0.883,
+        "rmse_cv_std": 0.041,
+        "acierto_aprob": 0.929
+      },
+      {
+        "modelo": "Gradient Boosting",
+        "MAE": 0.716,
+        "RMSE": 1.086,
+        "R2": 0.876,
+        "rmse_cv": 0.884,
+        "rmse_cv_std": 0.057,
+        "acierto_aprob": 0.929
+      },
+      {
+        "modelo": "SVR (RBF)",
+        "MAE": 0.845,
+        "RMSE": 1.213,
+        "R2": 0.845,
+        "rmse_cv": 1.072,
+        "rmse_cv_std": 0.148,
+        "acierto_aprob": 0.924
+      }
+    ],
+    "importancia": [
+      {
+        "variable": "nota_bim2",
+        "importancia": 2.3862291124119412,
+        "std": 0.08726877747604174
+      },
+      {
+        "variable": "grado",
+        "importancia": 0.2719473697123751,
+        "std": 0.032044975830734915
+      },
+      {
+        "variable": "edad",
+        "importancia": 0.26511862475768055,
+        "std": 0.02598648265046015
+      },
+      {
+        "variable": "nota_bim1",
+        "importancia": 0.2212421343764144,
+        "std": 0.0392208433803472
+      },
+      {
+        "variable": "inasistencias",
+        "importancia": 0.009367810107040834,
+        "std": 0.00658656565967964
+      },
+      {
+        "variable": "salud",
+        "importancia": 0.008849184075886078,
+        "std": 0.003762391832518933
+      },
+      {
+        "variable": "area",
+        "importancia": 0.007974460064905002,
+        "std": 0.007038275877221699
+      },
+      {
+        "variable": "salidas_amigos",
+        "importancia": 0.007963363923069282,
+        "std": 0.0022974364453091146
+      },
+      {
+        "variable": "turno",
+        "importancia": 0.007248651457817775,
+        "std": 0.002517728529953392
+      },
+      {
+        "variable": "educacion_madre",
+        "importancia": 0.0042819073540588445,
+        "std": 0.0023279303524733467
+      },
+      {
+        "variable": "tiempo_traslado",
+        "importancia": 0.004158537173358656,
+        "std": 0.0031879548648044444
+      },
+      {
+        "variable": "cursos_desaprobados",
+        "importancia": 0.003257332044781617,
+        "std": 0.0012573479410875285
+      }
+    ]
+  },
+  "alerta_temprana": {
+    "umbral": 0.57,
+    "escenarios": [
+      {
+        "escenario": "Fin del 2.° bimestre (bim1 + bim2)",
+        "umbral": 0.51,
+        "recall": 0.974,
+        "f1": 0.926,
+        "roc_auc": 0.983,
+        "MAE": 0.693,
+        "R2": 0.885
+      },
+      {
+        "escenario": "Alerta temprana (solo bim1)",
+        "umbral": 0.57,
+        "recall": 0.922,
+        "f1": 0.845,
+        "roc_auc": 0.954,
+        "MAE": 1.074,
+        "R2": 0.783
+      }
+    ]
+  },
+  "datos": {
+    "registros": 1044,
+    "estudiantes": 662,
+    "registros_regresion": 991,
+    "pct_desaprobados": 36.7
+  },
+  "versiones": {
+    "scikit-learn": "1.9.1",
+    "polars": "2.2.0"
+  }
+}

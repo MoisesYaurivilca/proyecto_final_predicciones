@@ -1,0 +1,3 @@
+escenario,umbral,recall,f1,roc_auc,MAE,R2
+Fin del 2.° bimestre (bim1 + bim2),0.51,0.974,0.926,0.983,0.693,0.885
+Alerta temprana (solo bim1),0.57,0.922,0.845,0.954,1.074,0.783

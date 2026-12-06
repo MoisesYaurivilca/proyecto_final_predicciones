@@ -1,0 +1,5 @@
+modelo,accuracy,bal_accuracy,precision,recall,f1,roc_auc,pr_auc,f1_cv,f1_cv_std,seg,archivo,seleccionado
+Random Forest,0.943,0.949,0.882,0.974,0.926,0.983,0.97,0.893,0.022,7.176,Random Forest Classifier.joblib,true
+Gradient Boosting,0.943,0.944,0.901,0.948,0.924,0.977,0.956,0.885,0.024,3.315,Gradient Boosting Classifier.joblib,false
+Regresión Logística,0.91,0.915,0.837,0.935,0.883,0.98,0.964,0.881,0.025,7.256,Logistic Regression.joblib,false
+SVM (RBF),0.91,0.915,0.837,0.935,0.883,0.977,0.964,0.86,0.014,0.875,SVM Classifier.joblib,false
